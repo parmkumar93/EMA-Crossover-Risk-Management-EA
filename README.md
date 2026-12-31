@@ -279,3 +279,16 @@ Forex and CFD trading involve substantial financial risk. Automated strategies c
 Past backtesting or demo performance does not guarantee future results.
 
 Use this EA at your own risk. Always conduct independent testing and apply appropriate risk management before considering live trading.
+
+
+
+MT5-EMA-Crossover-Risk-Management-EA/
+├── README.md
+├── aloted money compuding 5 (2).mq5
+└── aloted money compuding 5 (2).ex5
+
+
+
+
+
+
